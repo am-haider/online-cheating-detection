@@ -81,6 +81,14 @@ Enter the exam-session details, pick Logistic Regression or Linear
 Regression, and press Predict. Or open `Notebooks/program.ipynb` to rerun
 the analysis and retrain the models.
 
+For deployment, the included `Procfile` runs the same app headless and
+binds to all interfaces, using the platform's `$PORT` when one is set and
+port 8501 otherwise:
+
+```bash
+streamlit run frontend.py --server.headless=true --server.port=${PORT:-8501} --server.address=0.0.0.0
+```
+
 ## Notes
 
 - The notebook reads the dataset from a local Windows path; point it at
