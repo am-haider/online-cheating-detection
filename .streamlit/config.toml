@@ -1,0 +1,8 @@
+# Streamlit deployment settings.
+# Headless mode stops Streamlit trying to open a browser on a server,
+# and usage stats are turned off so no usage data is collected.
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
