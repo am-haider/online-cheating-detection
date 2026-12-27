@@ -64,6 +64,8 @@ online-cheating-detection/
 │   ├── logistic_pipeline.pkl
 │   └── LinearRegression_pipeline.pkl
 ├── frontend.py                        # Streamlit app
+├── .streamlit/config.toml             # headless server, usage stats off
+├── MODEL_CARD.md                      # model details and limitations
 ├── requirements.txt
 ├── runtime.txt                        # python-3.12.0
 ├── Procfile                           # Streamlit deployment
