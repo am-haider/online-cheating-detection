@@ -53,6 +53,10 @@ explored in the notebook.
 The two saved pipelines used by the app are in `Notebooks/`:
 `logistic_pipeline.pkl` and `LinearRegression_pipeline.pkl`.
 
+See [MODEL_CARD.md](MODEL_CARD.md) for the intended use, limitations
+and the reasons a prediction from this app should be treated as a risk
+signal to review, not proof of cheating.
+
 ## Project layout
 
 ```
